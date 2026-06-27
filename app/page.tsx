@@ -1,65 +1,126 @@
+"use client";
+
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+    <div data-layer="Desktop - 1" className="Desktop1" style={{ width: 1440, height: 3541, position: 'relative', background: 'white', overflow: 'hidden' }}>
+      <Link href="/" data-layer="Home" className="Home" style={{ left: 512, top: 58, position: 'absolute', color: '#55040A', fontSize: 24, fontFamily: 'Inter', fontWeight: '400', wordWrap: 'break-word' }}>Home</Link>
+      <div data-layer="New Arrivals" className="NewArrivals" style={{ left: 627, top: 58, position: 'absolute', color: '#55040A', fontSize: 24, fontFamily: 'Inter', fontWeight: '400', wordWrap: 'break-word' }}>New Arrivals</div>
+      <Link href="/gallery" data-layer="Gallery" className="Gallery" style={{ left: 796, top: 58, position: 'absolute', color: '#55040A', fontSize: 24, fontFamily: 'Inter', fontWeight: '400', wordWrap: 'break-word' }}>Gallery</Link>
+      <Link href="/about" data-layer="About" className="About" style={{ left: 905, top: 58, position: 'absolute', color: '#55040A', fontSize: 24, fontFamily: 'Inter', fontWeight: '400', wordWrap: 'break-word' }}>About</Link>
+      <Link href="/contact" data-layer="Contact" className="Contact" style={{ left: 999, top: 58, position: 'absolute', color: '#55040A', fontSize: 24, fontFamily: 'Inter', fontWeight: '400', wordWrap: 'break-word' }}>Contact</Link>
+      <div data-layer="Rectangle 1" className="Rectangle1" style={{ width: 282, height: 77, left: 1140, top: 17, position: 'absolute', background: '#55040A', boxShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)', borderRadius: 40 }} />
+      <Link href="/booking"><div className="left-[1175px] top-[35px] absolute justify-start text-rose-50 text-4xl font-bold font-['Inter']">Book Fitting</div></Link>
+      <div data-layer="New Arrivals" className="NewArrivals" style={{ left: 32, top: 770, position: 'absolute', color: 'black', fontSize: 36, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>New Arrivals</div>
+      <div data-layer="Gallery" className="Gallery" style={{ left: 32, top: 1505, position: 'absolute', color: 'black', fontSize: 38, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Gallery</div>
+      <div data-layer="Explore Collections" className="ExploreCollections" style={{ left: 32, top: 2743, position: 'absolute', color: 'black', fontSize: 36, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Explore  Collections</div>
+      <Image data-layer="Rectangle 2" className="Rectangle2" style={{ width: 1566, height: 587, left: -53, top: 100, position: 'absolute', boxShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)', objectFit: 'cover' }} src="/images/rectangle-2.png" alt="" width={1566} height={587} />
+      <div data-layer="Rectangle 3" className="Rectangle3" style={{ width: 1128, height: 101, left: 138, top: 637, position: 'absolute', background: '#55040A', boxShadow: '0px 8px 4px rgba(0, 0, 0, 0.25)', borderRadius: 35 }} />
+      <div data-layer="Rectangle 5" className="Rectangle5" style={{ width: 410, height: 574, left: 79, top: 846, position: 'absolute', background: 'linear-gradient(0deg, #FFEDED 0%, #FFEDED 100%), #FFEDED', boxShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)', borderRadius: 20 }} />
+      <div data-layer="Rectangle 33" className="Rectangle33" style={{ width: 410, height: 574, left: 934, top: 846, position: 'absolute', background: 'linear-gradient(0deg, #FFEDED 0%, #FFEDED 100%), #FFEDED', boxShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)', borderRadius: 20 }} />
+      <Image data-layer="Rectangle 31" className="Rectangle31" style={{ width: 393, height: 550, left: 92, top: 846, position: 'absolute', background: '#FFEDED', boxShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)', borderRadius: 20, objectFit: 'cover' }} src="/images/rectangle-31.png" alt="" width={393} height={550} />
+      <Image data-layer="Rectangle 34" className="Rectangle34" style={{ width: 393, height: 550, left: 947, top: 846, position: 'absolute', background: '#FFEDED', boxShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)', borderRadius: 20, objectFit: 'cover' }} src="/images/rectangle-34.png" alt="" width={393} height={550} />
+      <div data-layer="Rectangle 6" className="Rectangle6" style={{ width: 462, height: 639, left: 485, top: 816, position: 'absolute', background: '#55040A', boxShadow: '0px 8px 4px rgba(0, 0, 0, 0.25)', borderRadius: 20, border: '1px black solid' }} />
+      <Image data-layer="Rectangle 32" className="Rectangle32" style={{ width: 430, height: 619, left: 509, top: 836, position: 'absolute', boxShadow: '0px 8px 4px rgba(0, 0, 0, 0.25)', borderRadius: 20, border: '1px black solid', objectFit: 'cover' }} src="/images/rectangle-32.png" alt="" width={430} height={619} />
+      <Image data-layer="Ellipse 1" className="Ellipse1" style={{ width: 318, height: 321, left: 32, top: 1558, position: 'absolute', boxShadow: '0px 6px 4px rgba(0, 0, 0, 0.25)', borderRadius: 9999, objectFit: 'cover' }} src="/images/ellipse-1.png" alt="" width={318} height={321} />
+      <Image data-layer="Ellipse 2" className="Ellipse2" style={{ width: 319, height: 321, left: 373, top: 1558, position: 'absolute', boxShadow: '0px 6px 4px rgba(0, 0, 0, 0.25)', borderRadius: 9999, objectFit: 'cover' }} src="/images/ellipse-2.png" alt="" width={319} height={321} />
+      <Image data-layer="Ellipse 3" className="Ellipse3" style={{ width: 318, height: 321, left: 715, top: 1558, position: 'absolute', boxShadow: '0px 6px 4px rgba(0, 0, 0, 0.25)', objectFit: 'cover' }} src="/images/ellipse-3.png" alt="" width={318} height={321} />
+      <Image data-layer="Ellipse 4" className="Ellipse4" style={{ width: 318, height: 321, left: 1056, top: 1558, position: 'absolute', boxShadow: '0px 6px 4px rgba(0, 0, 0, 0.25)', borderRadius: 9999, objectFit: 'cover' }} src="/images/ellipse-4.png" alt="" width={318} height={321} />
+      <Image data-layer="Rectangle 8" className="Rectangle8" style={{ width: 447, height: 288, left: 32, top: 1931, position: 'absolute', boxShadow: '0px 6px 4px rgba(0, 0, 0, 0.25)', borderRadius: 25, objectFit: 'cover' }} src="/images/rectangle-8.png" alt="" width={447} height={288} />
+      <Image data-layer="Rectangle 24" className="Rectangle24" style={{ width: 268, height: 236, left: 17, top: 2837, position: 'absolute', boxShadow: '0px 6px 4px rgba(0, 0, 0, 0.25)', borderRadius: 25, objectFit: 'cover' }} src="/images/rectangle-24.png" alt="" width={268} height={236} />
+      <Image data-layer="Rectangle 22" className="Rectangle22" style={{ width: 448, height: 288, left: 500, top: 1931, position: 'absolute', boxShadow: '0px 6px 4px rgba(0, 0, 0, 0.25)', borderRadius: 25, objectFit: 'cover' }} src="/images/rectangle-22.png" alt="" width={448} height={288} />
+      <Image data-layer="Rectangle 25" className="Rectangle25" style={{ width: 268, height: 236, left: 298, top: 2837, position: 'absolute', boxShadow: '0px 6px 4px rgba(0, 0, 0, 0.25)', borderRadius: 25, objectFit: 'cover' }} src="/images/rectangle-25.png" alt="" width={268} height={236} />
+      <Image data-layer="Rectangle 27" className="Rectangle27" style={{ width: 268, height: 236, left: 867, top: 2837, position: 'absolute', boxShadow: '0px 6px 4px rgba(0, 0, 0, 0.25)', borderRadius: 25, objectFit: 'cover' }} src="/images/rectangle-27.png" alt="" width={268} height={236} />
+      <Image data-layer="Rectangle 10" className="Rectangle10" style={{ width: 447, height: 288, left: 969, top: 1931, position: 'absolute', boxShadow: '0px 6px 4px rgba(0, 0, 0, 0.25)', borderRadius: 25, objectFit: 'cover' }} src="/images/rectangle-10.png" alt="" width={447} height={288} />
+      <Image data-layer="Rectangle 26" className="Rectangle26" style={{ width: 269, height: 236, left: 579, top: 2837, position: 'absolute', boxShadow: '0px 6px 4px rgba(0, 0, 0, 0.25)', borderRadius: 25, objectFit: 'cover' }} src="/images/rectangle-26.png" alt="" width={269} height={236} />
+      <Image data-layer="Rectangle 28" className="Rectangle28" style={{ width: 268, height: 236, left: 1148, top: 2837, position: 'absolute', boxShadow: '0px 6px 4px rgba(0, 0, 0, 0.25)', borderRadius: 25, objectFit: 'cover' }} src="/images/rectangle-28.png" alt="" width={268} height={236} />
+      <div data-layer="Rectangle 23" className="Rectangle23" style={{ width: 1440, height: 441, left: 0, top: 2275, position: 'absolute', background: 'black', boxShadow: '0px 6px 4px rgba(0, 0, 0, 0.25)' }} />
+      <div data-layer="Rectangle 49" className="Rectangle49" style={{ width: 1440, height: 441, left: 0, top: 2275, position: 'absolute', background: 'black', boxShadow: '0px 6px 4px rgba(0, 0, 0, 0.25)' }} />
+      <div data-layer="Rectangle 30" className="Rectangle30" style={{ width: 472, height: 77, left: 479, top: 1378, position: 'absolute', background: 'white', boxShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)', borderRadius: 25 }} />
+      <div data-layer="Book Fitting" className="BookFitting" style={{ left: 586, top: 1396, position: 'absolute', color: '#55040A', fontSize: 40, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Book Fitting</div>
+      <div data-layer="WEAR YOUR" className="WearYour" style={{ width: 530, height: 131, left: 103, top: 184, position: 'absolute', color: '#FFEDED', fontSize: 96, fontFamily: 'Manuale', fontWeight: '400', wordWrap: 'break-word' }}>WEAR YOUR</div>
+      <div data-layer="CONFIDENCE" className="Confidence" style={{ width: 906, height: 104, left: 93, top: 279, position: 'absolute', color: 'white', fontSize: 128, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>CONFIDENCE</div>
+      <div data-layer="NEW LOOK" className="NewLook" style={{ left: 54, top: 2038, position: 'absolute', color: '#FFEFEF', fontSize: 38, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>NEW LOOK</div>
+      <div data-layer="Clients Review" className="ClientsReview" style={{ left: 605, top: 2324, position: 'absolute', color: '#FFEFEF', fontSize: 38, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Clients Review</div>
+      <div data-layer="Clients Review" className="ClientsReview" style={{ left: 605, top: 2324, position: 'absolute', color: '#FFEFEF', fontSize: 38, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Clients Review</div>
+      <div data-layer="10% OFF" className="Off" style={{ left: 513, top: 2038, position: 'absolute', color: '#FFEFEF', fontSize: 38, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>10% OFF</div>
+      <div data-layer="Visit us in Store" className="VisitUsInStore" style={{ left: 980, top: 2038, position: 'absolute', color: '#FFEFEF', fontSize: 38, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Visit us in Store</div>
+      <div data-layer="NEW SEASON" className="NewSeason" style={{ left: 54, top: 2007, position: 'absolute', color: '#FFEFEF', fontSize: 24, fontFamily: 'Anek Kannada', fontWeight: '400', wordWrap: 'break-word' }}>NEW SEASON</div>
+      <div data-layer="On Orders over 15" className="OnOrdersOver15" style={{ left: 209, top: 689, position: 'absolute', color: '#FFF384', fontSize: 16, fontFamily: 'Anek Kannada', fontWeight: '400', wordWrap: 'break-word' }}>On Orders over 15</div>
+      <div data-layer="30-day return policy" className="DayReturnPolicy" style={{ left: 463, top: 689, position: 'absolute', color: '#FFF384', fontSize: 16, fontFamily: 'Anek Kannada', fontWeight: '400', wordWrap: 'break-word' }}>30-day return policy</div>
+      <div data-layer="100% secure checkout" className="SecureCheckout" style={{ left: 725, top: 689, position: 'absolute', color: '#FFF384', fontSize: 16, fontFamily: 'Anek Kannada', fontWeight: '400', wordWrap: 'break-word' }}>100% secure checkout</div>
+      <div data-layer="unlimited amount of order" className="UnlimitedAmountOfOrder" style={{ left: 1012, top: 689, position: 'absolute', color: '#FFF384', fontSize: 16, fontFamily: 'Anek Kannada', fontWeight: '400', wordWrap: 'break-word' }}>unlimited amount of order</div>
+      <div data-layer="STUDENTS GET" className="StudentsGet" style={{ left: 513, top: 2007, position: 'absolute', color: '#FFEFEF', fontSize: 24, fontFamily: 'Anek Kannada', fontWeight: '400', wordWrap: 'break-word' }}>STUDENTS GET</div>
+      <div data-layer="Discover the latest trends" className="DiscoverTheLatestTrends" style={{ width: 424, left: 55, top: 2091, position: 'absolute', color: '#FFEFEF', fontSize: 24, fontFamily: 'Anek Kannada', fontWeight: '400', wordWrap: 'break-word' }}>Discover the latest trends</div>
+      <div data-layer="Handpicked style for every vibe" className="HandpickedStyleForEveryVibe" style={{ width: 424, left: 37, top: 2787, position: 'absolute', color: 'black', fontSize: 24, fontFamily: 'Anek Kannada', fontWeight: '400', wordWrap: 'break-word' }}>Handpicked style for every vibe</div>
+      <div data-layer="verify you are student and get a discount" className="VerifyYouAreStudentAndGetADiscount" style={{ width: 424, left: 513, top: 2091, position: 'absolute', color: '#FFEFEF', fontSize: 24, fontFamily: 'Anek Kannada', fontWeight: '400', wordWrap: 'break-word' }}>verify you are student and get a discount</div>
+      <div data-layer="Find your interest" className="FindYourInterest" style={{ width: 424, left: 989, top: 2091, position: 'absolute', color: '#FFEFEF', fontSize: 24, fontFamily: 'Anek Kannada', fontWeight: '400', wordWrap: 'break-word' }}>Find your interest</div>
+      <div data-layer="Rectangle 39" className="Rectangle39" style={{ width: 206, height: 49, left: 54, top: 2150, position: 'absolute', background: '#D9D9D9', borderRadius: 22 }} />
+      <div data-layer="Rectangle 40" className="Rectangle40" style={{ width: 206, height: 49, left: 513, top: 2150, position: 'absolute', background: '#D9D9D9', borderRadius: 22 }} />
+      <div data-layer="Rectangle 41" className="Rectangle41" style={{ width: 206, height: 49, left: 980, top: 2150, position: 'absolute', background: '#D9D9D9', borderRadius: 22 }} />
+      <div data-layer="SHOW NOW" className="ShowNow" style={{ left: 66, top: 2160, position: 'absolute', color: 'black', fontSize: 24, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>SHOW NOW</div>
+      <div data-layer="GET DISCOUNT" className="GetDiscount" style={{ left: 525, top: 2160, position: 'absolute', color: 'black', fontSize: 24, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>GET DISCOUNT</div>
+      <div data-layer="Visit Now" className="VisitNow" style={{ left: 992, top: 2160, position: 'absolute', color: 'black', fontSize: 24, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Visit Now</div>
+      <div data-layer="Free Shipping" className="FreeShipping" style={{ left: 198, top: 660, position: 'absolute', color: '#FFEDED', fontSize: 24, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Free Shipping</div>
+      <div data-layer="Easy Returns" className="EasyReturns" style={{ left: 452, top: 660, position: 'absolute', color: '#FFEDED', fontSize: 24, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Easy Returns</div>
+      <div data-layer="Rectangle 44" className="Rectangle44" style={{ width: 295, height: 65, left: 110, top: 535, position: 'absolute', background: '#FFEDED', boxShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)', borderRadius: 40 }} />
+      <div data-layer="Secure Payment" className="SecurePayment" style={{ left: 714, top: 660, position: 'absolute', color: '#FFEDED', fontSize: 24, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Secure Payment</div>
+      <div data-layer="Unlimited order" className="UnlimitedOrder" style={{ left: 1001, top: 660, position: 'absolute', color: '#FFEDED', fontSize: 24, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Unlimited order</div>
+      <div data-layer="Trendy piece. Timeless Styles G-Stitches has everything you need to look and feel your Best." className="TrendyPieceTimelessStylesGStitchesHasEverythingYouNeedToLookAndFeelYourBest" style={{ left: 119, top: 421, position: 'absolute', color: '#FFEDED', fontSize: 20, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Trendy piece. Timeless Styles<br />G-Stitches has everything you need to look<br />and feel your Best.</div>
+      <div data-layer="Rectangle 42" className="Rectangle42" style={{ width: 295, height: 65, left: 110, top: 531, position: 'absolute', background: '#55040A', boxShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)', borderRadius: 40 }} />
+      <div data-layer="Rectangle 45" className="Rectangle45" style={{ width: 360, height: 65, left: 419, top: 536, position: 'absolute', background: '#55040A', boxShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)', borderRadius: 40 }} />
+      <div data-layer="Rectangle 43" className="Rectangle43" style={{ width: 360, height: 65, left: 419, top: 531, position: 'absolute', background: '#FFEDED', boxShadow: '0px 4px 4px rgba(0, 0, 0, 0.25)', borderRadius: 40 }} />
+      <div data-layer="Shop Now" className="ShopNow" style={{ width: 221, height: 30, left: 153, top: 542, position: 'absolute', color: '#FFEDED', fontSize: 36, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Shop Now</div>
+      <Link href="/about" data-layer="Explore Collections" className="ExploreCollections" style={{ width: 362, height: 54, left: 448, top: 545, position: 'absolute', color: '#55040A', fontSize: 32, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Explore Collections</Link>
+      <div data-layer="Date Night" className="DateNight" style={{ left: 39, top: 2968, position: 'absolute', color: '#FFEDED', fontSize: 24, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Date Night</div>
+      <div data-layer="Weekend Vibes" className="WeekendVibes" style={{ left: 308, top: 2968, position: 'absolute', color: '#FFEDED', fontSize: 24, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Weekend  Vibes</div>
+      <div data-layer="Weddings" className="Weddings" style={{ left: 603, top: 2968, position: 'absolute', color: '#FFEDED', fontSize: 24, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Weddings</div>
+      <div data-layer="Everyday wears" className="EverydayWears" style={{ left: 882, top: 2968, position: 'absolute', color: '#FFEDED', fontSize: 24, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Everyday wears</div>
+      <div data-layer="Outings" className="Outings" style={{ left: 1172, top: 2968, position: 'absolute', color: '#FFEDED', fontSize: 24, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Outings</div>
+      <div data-layer="Testimonials" className="Testimonials" style={{ left: 664, top: 2295, position: 'absolute', color: 'white', fontSize: 24, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Testimonials</div>
+      <div data-layer="Testimonials" className="Testimonials" style={{ left: 664, top: 2295, position: 'absolute', color: 'white', fontSize: 24, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Testimonials</div>
+      <div data-layer="Rectangle 46" className="Rectangle46" style={{ width: 425, height: 295, left: 59, top: 2389, position: 'absolute', background: '#FFEFEF', borderRadius: 27 }} />
+      <div data-layer="Rectangle 50" className="Rectangle50" style={{ width: 425, height: 295, left: 59, top: 2389, position: 'absolute', background: '#FFEFEF', borderRadius: 27 }} />
+      <div data-layer="Rectangle 47" className="Rectangle47" style={{ width: 425, height: 295, left: 514, top: 2389, position: 'absolute', background: '#FFEFEF', borderRadius: 27 }} />
+      <div data-layer="Rectangle 51" className="Rectangle51" style={{ width: 425, height: 295, left: 514, top: 2389, position: 'absolute', background: '#FFEFEF', borderRadius: 27 }} />
+      <div data-layer="Rectangle 48" className="Rectangle48" style={{ width: 425, height: 295, left: 969, top: 2389, position: 'absolute', background: '#FFEFEF', borderRadius: 27 }} />
+      <div data-layer="Rectangle 52" className="Rectangle52" style={{ width: 425, height: 295, left: 969, top: 2389, position: 'absolute', background: '#FFEFEF', borderRadius: 27 }} />
+      <Image data-layer="Ellipse 5" className="Ellipse5" style={{ width: 77, height: 71, left: 80, top: 2592, position: 'absolute', borderRadius: 9999, objectFit: 'cover' }} src="/images/ellipse-5.png" alt="" width={77} height={71} />
+      <Image data-layer="Ellipse 6" className="Ellipse6" style={{ width: 77, height: 71, left: 525, top: 2592, position: 'absolute', borderRadius: 9999, objectFit: 'cover' }} src="/images/ellipse-6.png" alt="" width={77} height={71} />
+      <Image data-layer="Ellipse 7" className="Ellipse7" style={{ width: 77, height: 71, left: 977, top: 2592, position: 'absolute', borderRadius: 9999, objectFit: 'cover' }} src="/images/ellipse-7.png" alt="" width={77} height={71} />
+      <div data-layer=""className="LoremIpsumDolorSitAmetConsecteturAdipiscingElitSedDoEiusmodTemporIncididuntUtLaboreEtDolore" style={{ width: 270, left: 122, top: 2451, position: 'absolute', textAlign: 'center', color: 'black', fontSize: 13, fontFamily: 'Inter', fontStyle: 'italic', fontWeight: '700', wordWrap: 'break-word' }}>"Lorem ipsum dolor sit amet, consectetur adipiscing elit. <br />Sed do eiusmod tempor incididunt ut labore et dolore"</div>
+      <div data-layer=""className="LoremIpsumDolorSitAmetConsecteturAdipiscingElitSedDoEiusmodTemporIncididuntUtLaboreEtDolore" style={{ width: 270, left: 122, top: 2451, position: 'absolute', textAlign: 'center', color: 'black', fontSize: 13, fontFamily: 'Inter', fontStyle: 'italic', fontWeight: '700', wordWrap: 'break-word' }}>"Lorem ipsum dolor sit amet, consectetur adipiscing elit. <br />Sed do eiusmod tempor incididunt ut labore et dolore"</div>
+      <div data-layer=""className="LoremIpsumDolorSitAmetConsecteturAdipiscingElitSedDoEiusmodTemporIncididuntUtLaboreEtDolore" style={{ width: 270, left: 577, top: 2451, position: 'absolute', textAlign: 'center', color: 'black', fontSize: 13, fontFamily: 'Inter', fontStyle: 'italic', fontWeight: '700', wordWrap: 'break-word' }}>"Lorem ipsum dolor sit amet, consectetur adipiscing elit. <br />Sed do eiusmod tempor incididunt ut labore et dolore"</div>
+      <div data-layer=""className="LoremIpsumDolorSitAmetConsecteturAdipiscingElitSedDoEiusmodTemporIncididuntUtLaboreEtDolore" style={{ width: 270, left: 577, top: 2451, position: 'absolute', textAlign: 'center', color: 'black', fontSize: 13, fontFamily: 'Inter', fontStyle: 'italic', fontWeight: '700', wordWrap: 'break-word' }}>"Lorem ipsum dolor sit amet, consectetur adipiscing elit. <br />Sed do eiusmod tempor incididunt ut labore et dolore"</div>
+      <div data-layer=""className="LoremIpsumDolorSitAmetConsecteturAdipiscingElitSedDoEiusmodTemporIncididuntUtLaboreEtDolore" style={{ width: 270, left: 1032, top: 2451, position: 'absolute', textAlign: 'center', color: 'black', fontSize: 13, fontFamily: 'Inter', fontStyle: 'italic', fontWeight: '700', wordWrap: 'break-word' }}>"Lorem ipsum dolor sit amet, consectetur adipiscing elit. <br />Sed do eiusmod tempor incididunt ut labore et dolore"</div>
+      <div data-layer=""className="LoremIpsumDolorSitAmetConsecteturAdipiscingElitSedDoEiusmodTemporIncididuntUtLaboreEtDolore" style={{ width: 270, left: 1032, top: 2451, position: 'absolute', textAlign: 'center', color: 'black', fontSize: 13, fontFamily: 'Inter', fontStyle: 'italic', fontWeight: '700', wordWrap: 'break-word' }}>"Lorem ipsum dolor sit amet, consectetur adipiscing elit. <br />Sed do eiusmod tempor incididunt ut labore et dolore"</div>
+      <div data-layer="Stephanie Hebrew" className="StephanieHebrew" style={{ width: 270, left: 88, top: 2617, position: 'absolute', textAlign: 'center', color: 'black', fontSize: 13, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Stephanie Hebrew</div>
+      <div data-layer="Stephanie Hebrew" className="StephanieHebrew" style={{ width: 270, left: 543, top: 2617, position: 'absolute', textAlign: 'center', color: 'black', fontSize: 13, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Stephanie Hebrew</div>
+      <div data-layer="Stephanie Hebrew" className="StephanieHebrew" style={{ width: 270, left: 998, top: 2617, position: 'absolute', textAlign: 'center', color: 'black', fontSize: 13, fontFamily: 'Inter', fontWeight: '700', wordWrap: 'break-word' }}>Stephanie Hebrew</div>
+      <div data-layer="CEO, Tech com." className="CeoTechCom" style={{ width: 270, left: 58, top: 2632, position: 'absolute', textAlign: 'center', color: 'black', fontSize: 13, fontFamily: 'Jim Nightshade', fontWeight: '400', wordWrap: 'break-word' }}>CEO, Tech com.</div>
+      <div data-layer="CEO, Tech com." className="CeoTechCom" style={{ width: 270, left: 517, top: 2632, position: 'absolute', textAlign: 'center', color: 'black', fontSize: 13, fontFamily: 'Jim Nightshade', fontWeight: '400', wordWrap: 'break-word' }}>CEO, Tech com.</div>
+      <div data-layer="CEO, Tech com." className="CeoTechCom" style={{ width: 270, left: 968, top: 2632, position: 'absolute', textAlign: 'center', color: 'black', fontSize: 13, fontFamily: 'Jim Nightshade', fontWeight: '400', wordWrap: 'break-word' }}>CEO, Tech com.</div>
+      <div data-layer="Rectangle 29" className="Rectangle29" style={{ width: 1505, height: 441, left: -10, top: 3100, position: 'absolute', background: '#580208', boxShadow: '0px 6px 4px rgba(0, 0, 0, 0.25)' }} />
+      <div data-layer="CONTACT" className="Contact" style={{ left: 536, top: 3147, position: 'absolute', color: 'white', fontSize: 24, fontFamily: 'Inter', fontWeight: '600', wordWrap: 'break-word' }}>CONTACT </div>
+      <div data-layer="PAGES" className="Pages" style={{ left: 797, top: 3145, position: 'absolute', color: 'white', fontSize: 24, fontFamily: 'Inter', fontWeight: '600', wordWrap: 'break-word' }}>PAGES</div>
+      <div data-layer="HELP & SUPPORT" className="HelpSupport" style={{ left: 1000, top: 3147, position: 'absolute', color: 'white', fontSize: 24, fontFamily: 'Inter', fontWeight: '600', wordWrap: 'break-word' }}>HELP &amp; SUPPORT</div>
+      <div data-layer="FOLLOW US" className="FollowUs" style={{ left: 1270, top: 3147, position: 'absolute', color: 'white', fontSize: 24, fontFamily: 'Inter', fontWeight: '600', wordWrap: 'break-word' }}>FOLLOW US</div>
+      <div data-layer="+234 123456789 example@gmail.com" className="234123456789ExampleGmailCom" style={{ width: 250, left: 536, top: 3189, position: 'absolute', color: 'white', fontSize: 16, fontFamily: 'Inter', fontWeight: '600', lineHeight: '30px', wordWrap: 'break-word' }}>+234 123456789<br />example@gmail.com</div>
+      <div data-layer="Search About Us Contact Us Blog All Collection" className="SearchAboutUsContactUsBlogAllCollection" style={{ width: 150, left: 798, top: 3171, position: 'absolute', color: 'white', fontSize: 16, fontFamily: 'Inter', fontWeight: '600', lineHeight: '35px', wordWrap: 'break-word' }}>Search<br /><Link href="/about" style={{ color: 'white' }}>About Us</Link><br />Contact Us<br />Blog<br />All Collection</div>
+      <div data-layer="Contact Us cart products FAQ'S All Collection" className="ContactUsCartProductsFaqSAllCollection" style={{ width: 200, left: 1000, top: 3178, position: 'absolute', color: 'white', fontSize: 16, fontFamily: 'Inter', fontWeight: '600', lineHeight: '30px', wordWrap: 'break-word' }}>Contact Us<br />cart products<br />FAQ&rsquo;S<br />All Collection</div>
+      <div data-layer="Instagram Behance Pinterest Tiktok" className="InstagramBehancePinterestTiktok" style={{ width: 150, left: 1270, top: 3178, position: 'absolute', color: 'white', fontSize: 16, fontFamily: 'Inter', fontWeight: '600', lineHeight: '30px', wordWrap: 'break-word' }}>Instagram<br />Behance<br />Pinterest<br />Tiktok</div>
+      <div data-layer="Line 1" className="Line1" style={{ width: 1306.5, height: 0, left: 80, top: 3360, position: 'absolute', outline: '1px #FFEDED solid', outlineOffset: -0.5 }} />
+      <div data-layer="Subscribe to our newsletter" className="SubscribeToOurNewsletter" style={{ left: 47, top: 3385, position: 'absolute', color: 'white', fontSize: 24, fontFamily: 'Inter', fontStyle: 'italic', fontWeight: '500', wordWrap: 'break-word' }}>Subscribe to our newsletter</div>
+      <div data-layer="join our email newsletter to receive the latest product updates and receive 10% off your first order" className="JoinOurEmailNewsletterToReceiveTheLatestProductUpdatesAndReceive10OffYourFirstOrder" style={{ width: 342, left: 47, top: 3414, position: 'absolute', color: 'white', fontSize: 12, fontFamily: 'Inter', fontStyle: 'italic', fontWeight: '500', wordWrap: 'break-word' }}>join our email newsletter to receive the latest product updates and receive 10% off your first order</div>
+      <div data-layer="Rectangle 161" className="Rectangle161" style={{ width: 312, height: 31, left: 46, top: 3463, position: 'absolute', opacity: 0.97, background: '#FDF5F5', borderRadius: 12 }} />
+      <div data-layer="Email address" className="EmailAddress" style={{ left: 53, top: 3471, position: 'absolute', color: 'rgba(0, 0, 0, 0.32)', fontSize: 13, fontFamily: 'Inter', fontStyle: 'italic', fontWeight: '500', wordWrap: 'break-word' }}>Email address</div>
+      <div data-layer="Rectangle 162" className="Rectangle162" style={{ width: 88, height: 24, left: 264, top: 3467, position: 'absolute', background: '#580208', borderRadius: 13 }} />
+      <div data-layer="Submit" className="Submit" style={{ left: 287, top: 3471, position: 'absolute', color: 'white', fontSize: 12, fontFamily: 'Inter', fontWeight: '500', wordWrap: 'break-word' }}>Submit</div>
+      <div data-layer="G-STITCHES" className="GStitches" style={{ left: 39, top: 3300, position: 'absolute', opacity: 0.44, color: 'white', fontSize: 64, fontFamily: 'Inter', fontStyle: 'italic', fontWeight: '600', lineHeight: 30, wordWrap: 'break-word' }}>G-STITCHES</div>
+      <div data-layer="G-STITCHES" className="GStitches" style={{ left: 928, top: 3411, position: 'absolute', opacity: 0.44, color: 'white', fontSize: 64, fontFamily: 'Inter', fontStyle: 'italic', fontWeight: '600', lineHeight: 30, wordWrap: 'break-word' }}>G-STITCHES</div>
+      <div data-layer="2025 G-STITCHES all right reserved" className="GStitchesAllRightReserved" style={{ left: 39, top: 3346, position: 'absolute', opacity: 0.68, color: 'white', fontSize: 24, fontFamily: 'Inter', fontStyle: 'italic', fontWeight: '600', lineHeight: 30, wordWrap: 'break-word' }}>2025 G-STITCHES all right reserved</div>
     </div>
   );
 }
